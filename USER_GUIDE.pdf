@@ -1,0 +1,478 @@
+%PDF-1.3
+%ºß¬à
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 612. 792.]
+/Contents 4 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 4313
+>>
+stream
+0.200025 w
+0 G
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+40. 752. Td
+(Attendance & Leave Management System) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+40. 696. Td
+(Sections:) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+40. 668. Td
+(1. Overview) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+40. 654. Td
+(   - This application allows employees to check in/out, submit leave requests, and track timesheets.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+40. 640. Td
+(   - Admins can view/manage all attendance and leave data, assign roles, and generate reports.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+40. 612. Td
+(2. Login & Authentication) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+40. 598. Td
+(   - All users sign in using email/password on the /login page.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+40. 584. Td
+(   - New users are automatically added to the Firestore 'users' collection with role 'employee'.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+40. 570. Td
+(   - Admin accounts must be created by another admin by assigning the 'admin' role or manually in Firestore.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+40. 542. Td
+(3. Dashboard) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+40. 528. Td
+(   - Employees see today's attendance status and upcoming leaves.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+40. 514. Td
+(   - Admins see total present today, pending leave requests, and links to reports.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+40. 486. Td
+(4. Attendance Page) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+40. 472. Td
+(   - Employees can check in when arriving and check out when leaving. The button updates according to current status.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+40. 458. Td
+(   - Weekly timesheet grid allows entering hours per task per day, and saving to Firestore.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+40. 444. Td
+(   - Admins can view a full table of attendance records for all users.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+40. 416. Td
+(5. Leave Management) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+40. 402. Td
+(   - Employees request new leave, specifying type, dates and reason.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+40. 388. Td
+(   - Pending requests can be deleted before approval.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+40. 374. Td
+(   - Admins can view all leaves \(toggle 'View All Employee Leaves'\), approve/reject, and delete if needed.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+40. 360. Td
+(   - Admins also manage an employee directory, create employee profiles, and assign roles.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+40. 332. Td
+(6. Reports) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+40. 318. Td
+(   - Admins select a month to load attendance data.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+40. 304. Td
+(   - A summary table shows % presence, total hours, avg hours, and overtime per employee.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+40. 290. Td
+(   - Export summary as CSV for offline review.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+40. 262. Td
+(7. Firestore Structure) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+40. 248. Td
+(   - Collections: users, attendance, leave_requests, timesheets, employees.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+40. 234. Td
+(   - Security rules enforced; authenticated users may read/write their own documents. Admins have broader access.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+40. 206. Td
+(8. Deployment & Configuration) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+40. 192. Td
+(   - The Firebase project is defined in firebase.js and environment variables.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+40. 178. Td
+(   - Firestore rules are in firestore.rules; indexes in firestore.indexes.json.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+40. 150. Td
+(9. Troubleshooting & Tips) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+40. 136. Td
+(   - Ensure you are using an admin account to access admin pages.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+40. 122. Td
+(   - If data isn't appearing, check Firestore console for missing documents or permission errors.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+40. 108. Td
+(   - Use the browser console to capture JS errors.) Tj
+ET
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R ]
+/Count 1
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+6 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+10 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+11 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+12 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+13 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+14 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Italic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+16 0 obj
+<<
+/Type /Font
+/BaseFont /Times-BoldItalic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+17 0 obj
+<<
+/Type /Font
+/BaseFont /ZapfDingbats
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+18 0 obj
+<<
+/Type /Font
+/BaseFont /Symbol
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+/F3 7 0 R
+/F4 8 0 R
+/F5 9 0 R
+/F6 10 0 R
+/F7 11 0 R
+/F8 12 0 R
+/F9 13 0 R
+/F10 14 0 R
+/F11 15 0 R
+/F12 16 0 R
+/F13 17 0 R
+/F14 18 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+19 0 obj
+<<
+/Producer (jsPDF 4.1.0)
+/CreationDate (D:20260304145923+05'30')
+>>
+endobj
+20 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 21
+0000000000 65535 f 
+0000004485 00000 n 
+0000006302 00000 n 
+0000000015 00000 n 
+0000000120 00000 n 
+0000004542 00000 n 
+0000004667 00000 n 
+0000004797 00000 n 
+0000004930 00000 n 
+0000005067 00000 n 
+0000005190 00000 n 
+0000005319 00000 n 
+0000005451 00000 n 
+0000005587 00000 n 
+0000005715 00000 n 
+0000005842 00000 n 
+0000005971 00000 n 
+0000006104 00000 n 
+0000006206 00000 n 
+0000006550 00000 n 
+0000006636 00000 n 
+trailer
+<<
+/Size 21
+/Root 20 0 R
+/Info 19 0 R
+/ID [ <A69AB8A7DB3326FFC9C4F8C3423639F1> <A69AB8A7DB3326FFC9C4F8C3423639F1> ]
+>>
+startxref
+6740
+%%EOF
